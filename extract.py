@@ -1,5 +1,7 @@
 import sys
 
+import utils.transport
+import utils.session
 def extract_conflicts(filepath):
     with open(filepath, 'r') as f:
         content = f.read()
